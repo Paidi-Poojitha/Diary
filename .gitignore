@@ -1,10 +1,11 @@
 
 # Dependencies
 node_modules/
-frontend/node_modules/
-backend/node_modules/
 
-# Environment variables and secrets
+# Code0
+.code0/
+
+# Environment files
 .env
 .env.*
 !.env.example
@@ -14,8 +15,11 @@ dist/
 build/
 
 # Logs
-npm-debug.log*
 *.log
+
+# IDE
+.vscode/
+.idea/
 
 # Operating system
 .DS_Store
