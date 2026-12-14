@@ -8,11 +8,9 @@ You can find your old entries using search, filters and sorting.
 
 - Add a new entry with a title, description and mood
 - See all your saved entries
-- Edit an entry
-- Delete an entry
-- Search entries by title
-- Filter entries by mood
-- Filter entries by Today, This Week or This Month
+- Edit or Delete an entry
+- Search entries by title 
+- Filter entries by Mood or Today, This Week or This Month
 - Sort entries from newest to oldest or oldest to newest
 - See when entries are created and updated (saved automatically)
 
@@ -113,7 +111,12 @@ I used the Code0 extension in VS Code to understand the project, write code and 
 
 ## Screenshots
 
-![Home](screenshots/1.png) ![Entries,Serch,Filters](screenshots/2.png) ![Add Entry](screenshots/3.png)
+Home
+![Home](screenshots/1.png) 
+Entries,Serch,Filters
+![Entries,Serch,Filters](screenshots/2.png)
+Add Entry
+![Add Entry](screenshots/3.png)
 
 ## What is missing now
 
@@ -127,7 +130,6 @@ I used the Code0 extension in VS Code to understand the project, write code and 
 - Private entries for each user
 - Images in entries
 - Calendar view
-- Mood reports
 - Put the app online
 
 ## Author
@@ -135,6 +137,6 @@ I used the Code0 extension in VS Code to understand the project, write code and 
 **Poojitha Paidi**
 
 GitHub: https://github.com/paidi-poojitha
-=======
+
 
 
